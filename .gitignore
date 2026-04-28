@@ -1,0 +1,36 @@
+build/
+output/
+*.o
+*.obj
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.i
+*.ii
+*.sct
+*.dep
+*.log
+*.uvprojx
+*.uvoptx
+*.uvgui.*
+*.plg
+*.crf
+*.tra
+*.htm
+*.lnp
+*.scvd
+RTE/
+Objects/
+Listings/
+MDK-ARM/
+
+# =====================================
+# 临时文件/系统文件
+# =====================================
+*~
+.DS_Store
+Thumbs.db
+.vscode/

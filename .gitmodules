@@ -1,0 +1,6 @@
+[submodule "mylogger"]
+	path = mylogger
+	url = https://github.com/Kline66/mylogger.git
+[submodule "mystm32"]
+	path = mystm32
+	url = https://github.com/Kline66/mystm32.git
